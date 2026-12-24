@@ -1,12 +1,16 @@
-# How much does surprise cost after 1.Nf3?
+# How far can White stray from opening theory after 1.Nf3?
 
-A chess opening study for White, with **53 practice lines** and **36 engine evaluations across 17 positions**.
+My goal is to **deviate as far as possible from established opening lines at the smallest possible cost to White’s first-move advantage.**
 
-The goal is to reach a position you understand against someone who remembers more opening theory. Start with `Nf3`, `g3` and `Bg2`. Then look at Black’s center before deciding which pawn to move. The study pairs two questions at each decision point. How often did masters play this move? How much of White’s advantage did it keep?
+I built this repertoire for games against opponents who have memorized more theory than I have. I start with `1.Nf3`, `g3` and `Bg2`, then look for a move that takes us into unfamiliar territory where I understand the next pawn break and the exchanges it invites.
+
+I use two measures to choose between moves. **Rarity** tells me how often masters chose a move from that exact position. **Cost** is the gap between its Stockfish evaluation and the highest evaluation among the moves I tested there. When two moves score about the same, I prefer the rarer one.
+
+The study includes **53 practice lines** and **36 engine evaluations across 17 positions**.
 
 [Main repertoire](studies/Nf3-Reti.pgn) · [Six training chapters](studies/Nf3-surprise-moves.pgn) · [Move comparisons](data/evaluations.csv)
 
-## The first decision
+## Why I chose 7.d4
 
 `1.Nf3 d5 2.g3 Nf6 3.Bg2 e6 4.O-O Be7 5.c4 O-O 6.b3 c5`
 
@@ -20,13 +24,19 @@ White’s last move, `b3`, invites a second fianchetto. But the pawn on b3 does 
 | 7.cxd5 | 599 / 2,526 | 23.71% | +0.25 |
 | **7.d4** | **5 / 2,526** | **0.20%** | **+0.07** |
 
-The tradeoff was **18 centipawns** against the highest score among the three moves tested. In return, White gets a rare position with a simple rule for the exchanges.
+Masters played `7.cxd5` about **120 times as often** as `7.d4` here. Choosing `7.d4` cost **18 centipawns** in this search and left White close to equal. I’m willing to give up that small edge because I can prepare for three straightforward replies.
 
 - **Black takes on c4.** Play `7...dxc4 8.bxc4 cxd4 9.Nxd4`. The bishop on g2 now looks toward b7. The isolated c4-pawn needs watching.
 - **Black takes on d4.** Take on d5 first. After `7...cxd4 8.cxd5 Qxd5 9.Nxd4`, moving the knight uncovers an attack on the queen from g2.
 - **Black develops.** After `7...Nc6 8.cxd5 exd5 9.Bb2`, the second bishop helps defend d4.
 
-## What carried over to other positions?
+## A rarer move at almost no cost
+
+After `1.Nf3 Nf6 2.g3 g6 3.Bg2 Bg7 4.O-O O-O 5.c4 d6 6.Nc3 e5`, **7.Re1** came closest to my goal. None of the [2,543 master games in this sample](https://explorer.lichess.ovh/masters?play=g1f3,g8f6,g2g3,g7g6,f1g2,f8g7,e1g1,e8g8,c2c4,d7d6,b1c3,e7e5&topGames=0&moves=30) continued that way. Stockfish scored it **+0.24**, just **2 centipawns** behind `7.Rb1` at +0.26. The most popular move, `7.d3`, scored +0.16.
+
+The rook supports the e-pawn while I keep both `d3` and `d4` available. If Black pushes `7...e4`, I can play `8.Ng5` and attack the pawn.
+
+## When the same surprise costs too much
 
 The most reusable move was **c3 before d4** against a kingside fianchetto. In three tested positions it appeared in less than 1% of master games and scored within 0.19 of `c4`. If Black exchanges on d4, recapturing with the c-pawn frees c3 for the knight. If the pawn stays on c3, the knight may need to develop via d2.
 
@@ -58,7 +68,7 @@ The last row is the warning. Black is ready for `...e5`. Spending a tempo on `c3
 
 Scores in the tables use pawn units. Positive values favor White. A gap of a few centipawns can change with search depth or engine version. Each comparison is against the listed alternatives. Other legal moves may score higher.
 
-The study leaves two questions open. Will a given opponent be surprised? Will the repertoire improve results in actual games? A move can be absent from a sample and still be known through another move order. For example, `7.Re1` appeared in zero of 2,543 games in one position and once in 1,617 in a closely related position. Both lines can return to familiar play.
+Rarity is an imperfect measure of how far a game leaves theory. An unusual move can lead straight back to a familiar position through a different move order. That’s why the study includes Black’s replies. Whether an opponent is actually surprised, and whether that improves White’s results, remain open questions.
 
 ## Practice and verification
 
