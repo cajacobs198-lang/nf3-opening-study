@@ -1,0 +1,88 @@
+[Event "1.Nf3 | The delayed d4 break"]
+[Site "Opening study"]
+[Date "2026.12.23"]
+[Round "-"]
+[White "White repertoire"]
+[Black "Model responses"]
+[Result "*"]
+
+{ Start with the kingside fianchetto. The critical decision is whether Black has put pawns on both c5 and d5. Go to move seven for the surprise. The variations show the most useful detours. }
+1. Nf3
+{ Control e5 and leave both central pawns at home. The order 1...Nf6 2.g3 d5 reaches the same position as the main line after two moves. }
+1... d5 ( 1... Nf6 2. g3 g6 3. Bg2 Bg7 4. O-O O-O 5. c4 d6 6. Nc3 e5 7. Rb1
+{ Preparing b4 gives the rook a job. If ...a5 restrains b4, build up with d3 and a3 first. }
+) ( 1... c5 2. g3 Nc6 3. Bg2 g6 ( 3... e5 4. c4
+{ Control d5. Follow with Nc3, castling and d3. } ) 4. O-O Bg7 5. c3
+{ Moving the b-pawn here would expose the a1-rook to ...Bxa1. Support d4 with c3. }
+5... Nf6 6. d4 cxd4 7. cxd4
+{ The c-pawn replaces the d-pawn. Develop Nc3 and watch for a knight jump to e5. } ) (
+1... f5 2. g3 Nf6 3. Bg2 g6 4. O-O Bg7 5. d3 O-O 6. e4
+{ Challenge the Dutch center. Check the positions of both kings before using the following tactic. }
+6... fxe4 7. dxe4 Nxe4 8. Qd5+ Kh8 9. Qxe4
+{ The queen checks on d5 and picks up the knight on e4. White has won a knight for a pawn. } ) 2. g3 Nf6 ( 2... c5
+3. Bg2 Nc6 4. d4 { Strike before castling. The c6-knight supports ...e5. } 4... cxd4 5.
+Nxd4 e5 6. Nxc6 bxc6 7. c4
+{ A reversed Gruenfeld. The c-pawn and bishop challenge d5. Castle soon. } ) 3. Bg2
+{ The bishop will come alive when the f3-knight moves. Look along g2-f3-e4-d5. } 3...
+e6 ( 3... c6 4. O-O Bf5 ( 4... Bg4 5. c4 e6 6. d4
+{ Contest the center. If the bishop stays on g4, Qb3 can pressure b7. } ) 5. c4 e6 6.
+Qb3
+{ The bishop left c8, so b7 is vulnerable. Attack it while keeping the pressure on d5. }
+6... Qb6 7. d3 Nbd7 8. Be3
+{ The bishop attacks b6 through d4 and c5. If Black trades queens, axb3 opens the a-file and supports c4. }
+) ( 3... c5 4. O-O Nc6 5. d4
+{ Fight the c5-d5 pawn pair. Do not wait for Black to add ...e5. } 5... cxd4 6. Nxd4 e5
+7. Nxc6 bxc6 8. c4
+{ Attack the d5-pawn with the c-pawn and the bishop on g2. Develop Nc3. } ) ( 3... g6
+4. O-O Bg7 5. c4 O-O 6. cxd5 Nxd5 7. d4
+{ Play against the knight on d5. Nc3 and e4 can claim space once the tactics allow it. }
+) 4. O-O Be7 ( 4... c5 5. c4 Nc6 6. cxd5 exd5 7. d4
+{ Here Black has delayed castling and developed the knight to c6. Challenge the center before the second fianchetto. }
+) 5. c4 { Attack d5 before deciding where the d-pawn belongs. } 5... O-O ( 5... dxc4 6.
+Qa4+ c6 7. Qxc4
+{ Recover the pawn while the king is still on e8. Retreat to c2 if ...b5 attacks the queen. }
+) ( 5... d4 6. e3
+{ Attack the advanced pawn right away, before spending a move on b3. } ) 6. b3
+{ The b-pawn protects c4 and clears b2. A second fianchetto is optional. } 6... c5 (
+6... b6 7. Bb2 Bb7 8. Nc3
+{ There is time for the second fianchetto. Nc3 adds pressure to d5. The knight can move to a4 if chased. }
+8... c5 ( 8... d4 9. Na4 c5 10. e3
+{ Hit the advanced pawn. From a4 the knight pressures c5 and can return to c3 when d4 clears. }
+) 9. cxd5 Nxd5 10. d4
+{ Claim the center. A rook can come to d1 after the queen moves. } ) ( 6... d4 7. e3
+{ Black has already taken d4. Challenge that pawn instead of trying to build the double fianchetto. }
+7... c5 8. Ne5
+{ Uncover the g2-bishop on the long diagonal and make it harder for Black to play ...Nc6. }
+8... Nfd7 9. exd4 cxd4 10. Nxd7 Nxd7 11. d3
+{ Blockade the pawn. Ba3 can trade the dark-squared bishops. } ) ( 6... a5 7. d4 a4 8.
+Ba3 { Use b2 as a transit square. Ba3 challenges the bishop on e7. } ) ( 6... c6 7. d4
+{ Take central space while the c6-pawn holds d5. Bb2, Nbd2 and Qc2 are natural options. }
+) 7. d4 $5
+{ This is the surprise. Both black pawns are still on c5 and d5. Occupy d4 before Black can advance there. The b-pawn can replace the c-pawn if Black takes it. }
+7... dxc4 ( 7... cxd4 8. cxd5
+{ Take on d5 first. An immediate Nxd4 would let Black play ...e5 while keeping the d5-pawn. }
+8... Qxd5 ( 8... Nxd5 9. Nxd4 Bd7 10. Bb2
+{ With the center open, both bishops have long diagonals. Bring the b1-knight into play. }
+) ( 8... exd5 9. Nxd4 Nc6 10. Nc3
+{ The knight on d4 blockades the isolated d5-pawn. Follow with Bb2. } ) 9. Nxd4
+{ The knight recaptures and uncovers an attack by Bg2 on the queen. This is why the move order matters. [%cal Gg2d5] }
+9... Qa5 10. Qc2
+{ The queen leaves the d-file before Black can play ...Rd8. Continue with Bb2 and develop the queenside knight. }
+) ( 7... Nc6 8. cxd5
+{ Resolve the tension before Black can pile up more pressure on d4. } 8... exd5 ( 8...
+Nxd5 9. Bb2 cxd4 10. Nxd4
+{ Both fianchettoed bishops are active. Yuffa-Costa, Bundesliga 2023, reached this position from 1.d4. }
+) 9. Bb2 { Support d4 with the second bishop. Develop Nc3 and watch for ...Ne4. } ) 8.
+bxc4 { Keep a pawn on c4 to control d5. The b-file is now half-open for White. } 8...
+cxd4 ( 8... Nc6 9. e3 { Strengthen d4. If ...Na5 attacks c4, Qe2 protects it. } ) 9.
+Nxd4
+{ Material is level. The knight has cleared f3 and the bishop looks towards b7. The isolated pawn on c4 is a target, so finish developing promptly. }
+9... Qb6 ( 9... e5 10. Nc2
+{ Keep d5 under control with the c-pawn. Develop the other knight to c3 and consider Ba3 to trade bishops. }
+( 10. Nb5 Nc6 11. N1c3 Be6 12. Nd5
+{ Kovacevic-Wagner, Bundesliga 2025, reached this position via 1...Nf6. The c4-pawn protects the knight on d5. }
+) ) 10. Be3
+{ Defend d4 while developing. The bishop belongs on e3 here, even though b2 is available. }
+10... Rd8 11. Qb3
+{ Offer a queen trade. After ...Qxb3, Nxb3 moves the knight out of danger and keeps d4 under control. }
+*

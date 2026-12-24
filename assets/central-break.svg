@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="642" height="642" viewBox="0 0 428 428" role="img" aria-label="White to move after 6...c5. Arrow from d2 to d4.">
+  <defs>
+    <g id="rt-p"><path d="M11 39Q11 33 17 29L19 23C10 19 16 8 24 8S38 19 29 23L31 29Q37 33 37 39Z"/><path d="M18 25H30M14 35H34" fill="none" stroke="currentColor" stroke-width="1.55"/></g>
+    <g id="rt-r"><path d="M10 39V35L14 31V18L10 14V7H16V11H21V7H27V11H32V7H38V14L34 18V31L38 35V39Z"/><path d="M14 17H34M15 21H33M15 31H33M12 35H36" stroke="currentColor" stroke-width="1.5"/></g>
+    <g id="rt-n"><path d="M10 39V35C12 29 24 26 23 18L16 24L9 26L6 22L14 11L19 9L18 4L25 8C35 9 41 19 38 35L39 39Z"/><path d="M27 11Q38 17 34 31M12 35H37" stroke="currentColor" fill="none" stroke-width="1.65"/><circle cx="17" cy="15" r="1.85" fill="currentColor" stroke="none"/><circle cx="10" cy="22" r="1" fill="currentColor" stroke="none"/></g>
+    <g id="rt-b"><circle cx="24" cy="6" r="3"/><path d="M16 29Q8 22 24 8Q40 22 32 29L34 32Q41 34 41 39Q31 39 24 37Q17 39 7 39Q7 34 14 32Z"/><path d="M29 14L22 22M16 28H32M15 32H33" stroke="currentColor" fill="none"/></g>
+    <g id="rt-q"><path d="M13 34L6 13L17 23L15 9L23 21L24 6L27 21L34 9L32 23L42 13L35 34L37 39H11Z"/><g stroke-width="1.6"><circle cx="6" cy="12" r="2.6"/><circle cx="15" cy="9" r="2.6"/><circle cx="24" cy="6" r="2.6"/><circle cx="34" cy="9" r="2.6"/><circle cx="42" cy="12" r="2.6"/></g><path d="M12 28Q24 24 36 28M13 32Q24 29 35 32M13 35H35" fill="none" stroke="currentColor" stroke-width="1.65"/></g>
+    <g id="rt-k"><path d="M24 3V13M19 7H29" stroke-width="2.8"/><path d="M13 33C3 23 5 12 17 17Q24 6 31 17C43 12 45 23 35 33L37 39H11Z"/><path d="M17 17Q23 20 24 27Q25 20 31 17M12 30Q24 26 36 30M13 34Q24 31 35 34" stroke="currentColor" fill="none" stroke-width="1.7"/></g>
+  </defs>
+  <rect width="428" height="428" rx="10" fill="#203f36"/>
+  <g shape-rendering="crispEdges">
+    <rect x="22" y="22" width="384" height="384" fill="#f9f4df"/>
+    <rect x="70" y="22" width="48" height="48" fill="#8bab92"/>
+    <rect x="166" y="22" width="48" height="48" fill="#8bab92"/>
+    <rect x="262" y="22" width="48" height="48" fill="#8bab92"/>
+    <rect x="358" y="22" width="48" height="48" fill="#8bab92"/>
+    <rect x="22" y="70" width="48" height="48" fill="#8bab92"/>
+    <rect x="118" y="70" width="48" height="48" fill="#8bab92"/>
+    <rect x="214" y="70" width="48" height="48" fill="#8bab92"/>
+    <rect x="310" y="70" width="48" height="48" fill="#8bab92"/>
+    <rect x="70" y="118" width="48" height="48" fill="#8bab92"/>
+    <rect x="166" y="118" width="48" height="48" fill="#8bab92"/>
+    <rect x="262" y="118" width="48" height="48" fill="#8bab92"/>
+    <rect x="358" y="118" width="48" height="48" fill="#8bab92"/>
+    <rect x="22" y="166" width="48" height="48" fill="#8bab92"/>
+    <rect x="118" y="166" width="48" height="48" fill="#8bab92"/>
+    <rect x="214" y="166" width="48" height="48" fill="#8bab92"/>
+    <rect x="310" y="166" width="48" height="48" fill="#8bab92"/>
+    <rect x="70" y="214" width="48" height="48" fill="#8bab92"/>
+    <rect x="166" y="214" width="48" height="48" fill="#8bab92"/>
+    <rect x="262" y="214" width="48" height="48" fill="#8bab92"/>
+    <rect x="358" y="214" width="48" height="48" fill="#8bab92"/>
+    <rect x="22" y="262" width="48" height="48" fill="#8bab92"/>
+    <rect x="118" y="262" width="48" height="48" fill="#8bab92"/>
+    <rect x="214" y="262" width="48" height="48" fill="#8bab92"/>
+    <rect x="310" y="262" width="48" height="48" fill="#8bab92"/>
+    <rect x="70" y="310" width="48" height="48" fill="#8bab92"/>
+    <rect x="166" y="310" width="48" height="48" fill="#8bab92"/>
+    <rect x="262" y="310" width="48" height="48" fill="#8bab92"/>
+    <rect x="358" y="310" width="48" height="48" fill="#8bab92"/>
+    <rect x="22" y="358" width="48" height="48" fill="#8bab92"/>
+    <rect x="118" y="358" width="48" height="48" fill="#8bab92"/>
+    <rect x="214" y="358" width="48" height="48" fill="#8bab92"/>
+    <rect x="310" y="358" width="48" height="48" fill="#8bab92"/>
+  </g>
+  <g fill="#f7f3df" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="middle">
+    <text x="11" y="50">8</text>
+    <text x="46" y="421">a</text>
+    <text x="11" y="98">7</text>
+    <text x="94" y="421">b</text>
+    <text x="11" y="146">6</text>
+    <text x="142" y="421">c</text>
+    <text x="11" y="194">5</text>
+    <text x="190" y="421">d</text>
+    <text x="11" y="242">4</text>
+    <text x="238" y="421">e</text>
+    <text x="11" y="290">3</text>
+    <text x="286" y="421">f</text>
+    <text x="11" y="338">2</text>
+    <text x="334" y="421">g</text>
+    <text x="11" y="386">1</text>
+    <text x="382" y="421">h</text>
+  </g>
+  <g stroke="#172524" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#172524" color="#fffdf6">
+      <use id="c5" x="118" y="166" xlink:href="#rt-p"/>
+      <use id="d5" x="166" y="166" xlink:href="#rt-p"/>
+      <use id="e6" x="214" y="118" xlink:href="#rt-p"/>
+      <use id="f6" x="262" y="118" xlink:href="#rt-n"/>
+      <use id="a7" x="22" y="70" xlink:href="#rt-p"/>
+      <use id="b7" x="70" y="70" xlink:href="#rt-p"/>
+      <use id="e7" x="214" y="70" xlink:href="#rt-b"/>
+      <use id="f7" x="262" y="70" xlink:href="#rt-p"/>
+      <use id="g7" x="310" y="70" xlink:href="#rt-p"/>
+      <use id="h7" x="358" y="70" xlink:href="#rt-p"/>
+      <use id="a8" x="22" y="22" xlink:href="#rt-r"/>
+      <use id="b8" x="70" y="22" xlink:href="#rt-n"/>
+      <use id="c8" x="118" y="22" xlink:href="#rt-b"/>
+      <use id="d8" x="166" y="22" xlink:href="#rt-q"/>
+      <use id="f8" x="262" y="22" xlink:href="#rt-r"/>
+      <use id="g8" x="310" y="22" xlink:href="#rt-k"/>
+    </g>
+    <g fill="#fffdf6" color="#172524">
+      <use id="a1" x="22" y="358" xlink:href="#rt-r"/>
+      <use id="b1" x="70" y="358" xlink:href="#rt-n"/>
+      <use id="c1" x="118" y="358" xlink:href="#rt-b"/>
+      <use id="d1" x="166" y="358" xlink:href="#rt-q"/>
+      <use id="f1" x="262" y="358" xlink:href="#rt-r"/>
+      <use id="g1" x="310" y="358" xlink:href="#rt-k"/>
+      <use id="a2" x="22" y="310" xlink:href="#rt-p"/>
+      <use id="d2" x="166" y="310" xlink:href="#rt-p"/>
+      <use id="e2" x="214" y="310" xlink:href="#rt-p"/>
+      <use id="f2" x="262" y="310" xlink:href="#rt-p"/>
+      <use id="g2" x="310" y="310" xlink:href="#rt-b"/>
+      <use id="h2" x="358" y="310" xlink:href="#rt-p"/>
+      <use id="b3" x="70" y="262" xlink:href="#rt-p"/>
+      <use id="f3" x="262" y="262" xlink:href="#rt-n"/>
+      <use id="g3" x="310" y="262" xlink:href="#rt-p"/>
+      <use id="c4" x="118" y="214" xlink:href="#rt-p"/>
+    </g>
+  </g>
+  <path d="M190 232 L205 254 H195 V312 Q190 316 185 312 V254 H175 Z" fill="#cf4925" stroke="#fff8db" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

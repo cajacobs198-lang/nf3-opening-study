@@ -1,0 +1,37 @@
+id,move,played,depth,white_cp,line
+central-break,d4,5,30,7,dxc4 bxc4 cxd4 Nxd4 Qb6 Ba3 Bxa3 Nxa3 e5 Nb3 Qb4 Nb5 Qxc4 Nd6
+central-break,cxd5,599,30,25,exd5 d4 Nc6 Bb2 Ne4 dxc5 Bxc5 e3 Qe7 Nc3 Nxc3 Bxc3 Rd8 Rc1
+central-break,Bb2,1299,30,-23,d4 b4 Re8 Re1 Nbd7 b5 e5 d3 a6 e3 Ra7 a4 h6 Nbd2
+mirror,c3,13,23,4,d5 d4 a5 a4 Re8 Bf4 Nbd7 Nbd2 h6
+mirror,c4,2796,23,23,c6 d4 d5 cxd5 cxd5 Nc3 Nc6 Ne5 Bf5 Bf4 Rc8 e3
+grunfeld,c3,5,23,11,O-O d4 a5 a4 Re8 Re1 Nbd7 c4 c6 h3 e6 Bf4
+grunfeld,c4,485,23,18,dxc4 Qa4+ Nfd7 Qxc4 Nb6 Qc2 e5 d3 h6 Qc5 Nc6 Nc3
+dutch,c3,7,23,38,a5 d4 O-O a4 d5 Qb3 e6 c4 c6 Bf4 Ne4 Nbd2
+dutch,c4,298,23,49,d6 d4 c6 b4 Ne4 Qd3 Na6 a3 O-O Nbd2 Nxd2 Bxd2
+broad-center,c3,2,23,-54,e5 d3 Be7 a3 O-O b4 e4 dxe4 Nxe4 Be3 Re8 Bxc5
+broad-center,d4,1137,23,35,e6 c4 dxc4 dxc5 Qxd1 Rxd1 Bxc5 Nbd2 c3 bxc3 O-O Nb3
+bishop-f5,Nh4,17,23,22,Bc8 d4 g6 c4 Bg7 Qd3 O-O Nc3 a5 Rd1 a4 Rb1
+bishop-f5,c4,538,23,34,e6 Qb3 Qb6 d3 Nbd7 cxd5 exd5 Nc3 Qxb3 axb3 Be6 Nd4
+bishop-g4,Ne5,234,23,2,Bf5 d4 Nbd7 c4 e6 Nc3 Be7 Qb3 Qb6 Nxd7 Nxd7 e4
+bishop-g4,c4,982,23,15,e6 d3 Be7 h3 Bxf3 Bxf3 dxc4 dxc4 Qxd1 Rxd1 Nbd7 b3
+slav-f5,Nc3,2,23,18,d4 Na4 c5 a3 Nc6 d3 Be7 Nh4 Bg4 b4 cxb4 axb4
+slav-f5,Qb3,227,23,30,Qb6 d3 Nbd7 cxd5 exd5 Qc2 Qc5 Qd1 Be7 Nc3 O-O e4
+slav-g4,Nc3,2,23,12,d4 Na4 Bxf3 Bxf3 Nbd7 b4 Bxb4 Rb1 Qa5 Qb3 Bd6 Bb2
+slav-g4,d3,471,23,18,Be7 Qb3 Qb6 Be3 Qxb3 axb3 Bxf3 Bxf3 Na6 d4 Nb4 Rc1
+kings-indian-e5,Re1,0,23,24,Nc6 d3 h6 Rb1 a5 b3 Be6 Bb2 Re8 h3 d5 Nb5
+kings-indian-e5,d3,1726,23,16,Nc6 Rb1 a5 a3 Nd4 b4 axb4 axb4 c6 b5 Bg4 Be3
+kings-indian-e5,Rb1,98,23,26,a5 d3 Nbd7 a3 Re8 Qc2 h6 e4 Nc5 b4 axb4 axb4
+kings-indian-nc6,Re1,1,23,14,e5 d3 Re8 Ng5 a6 Rb1 h6 Nge4 Nxe4 Nxe4 a5 a3
+kings-indian-nc6,d3,725,23,21,e5 Rb1 a5 b3 Re8 h3 d5 Bg5 d4 Ne4 Bf5 Nfd2
+early-b4,b4,0,23,44,c6 b5 d5 bxc6 bxc6 cxd5 cxd5 a4 e4 dxe4 Nxe4 Nxe4
+early-b4,Rb1,118,23,31,a5 e4 Nc5 h3 Ne6 Be3 c5 a3 b6 b4 axb4 axb4
+closed-english,Rb1,44,23,20,d6 a3 a5 d3 O-O Bg5 f6 Be3 Be6 Ne1 f5 Bg5
+closed-english,a3,633,23,24,O-O d3 d6 Rb1 a5 Ne1 Be6 Bg5 f6 Be3 f5 Bg5
+english-d6,Rb1,26,23,25,Nge7 a3 a5 d3 O-O Bd2 Rb8 Ne1 Be6 Nc2 d5 cxd5
+english-d6,a3,629,23,40,Nge7 Rb1 O-O b4 Rb8 d3 b6 Nd2 Nd4 Qa4 a6 e3
+retake-c5,Na3,128,23,52,Nc6 Nxc4 Be7 d4 Nxd4 Nxd4 cxd4 b3 O-O Bb2 Bc5 Rc1
+retake-c5,Qa4+,19,23,25,Bd7 Qxc4 b5 Qc2 Nc6 a4 bxa4 Nc3 Be7 d3 O-O Nxa4
+retake-c6,Na3,12,23,-41,b5 d3 cxd3 Ne5 Nd5 Nxd3 Be7 e4 Nb6 Qc2 b4 Nb1
+retake-c6,a4,118,23,34,Nbd7 Na3 Bxa3 Rxa3 a5 b3 cxb3 Rxb3 O-O Ba3 Re8 Qc2
+retake-be7,Na3,81,23,38,Bxa3 bxa3 O-O Bb2 c5 Qc2 Nbd7 Ne5 Nxe5 Bxe5 Qe7 Qb2
+retake-be7,Qa4+,92,23,39,c6 Qxc4 b5 Qc2 Bb7 d4 Nbd7 Nc3 Rc8 Ne5 Nxe5 dxe5
